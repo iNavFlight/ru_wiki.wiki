@@ -1,6 +1,6 @@
 ![](http://static.rcgroups.net/forums/attachments/6/1/0/3/7/6/a9088858-102-inav.png)
 
-INAV это ответвление cleanflight с акцентом на особенности использования GPS. В настоящее время она поддерживает POSHOLD (удержание позиции), RTH (возврат домой) с предопределенной высоты подъема, [[waypoints|iNavFlight Missions]](путевых точек маршрута) и Follow-me (следовать за мной). Поддерживается использование с самолетами и Мультикоптерами.
+INAV это ответвление cleanflight с акцентом на особенности использования GPS. В настоящее время она поддерживает POSHOLD (удержание позиции), RTH (возврат домой) с предопределенной высоты подъема, [[waypoints|iNavFlight Missions]] (путевых точек маршрута) и Follow-me (следовать за мной). Поддерживается использование с самолетами и Мультикоптерами.
 
 INAV have some settings that are different than stock cleanflight, and simply restoring settings from older cleanflight won't work.
 
