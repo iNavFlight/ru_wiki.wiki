@@ -6,16 +6,16 @@ INAV имеет множество настроек, отличающихся о
 
 ##It is ABSOLUTELY mandatory to read these pages.
 
-- [Начало работы с iNav](https://github.com/iNavFlight/inav/wiki/1.-Getting-started-with-iNav)
+- [Начало работы с iNav](https://github.com/iNavFlight/ru_wiki/wiki/1.-Getting-started-with-iNav)
 
-- [Калибровка сенсоров](https://github.com/iNavFlight/inav/wiki/4.-Sensor-calibration)
+- [Калибровка сенсоров](https://github.com/iNavFlight/ru_wiki/wiki/4.-Sensor-calibration)
 
-- [Инструкция для мультироторов](https://github.com/iNavFlight/inav/wiki/2.-Multirotor-guide) if your going to use it in a multirotor.
+- [Инструкция для мультироторов](https://github.com/iNavFlight/ru_wiki/wiki/2.-Multirotor-guide) if your going to use it in a multirotor.
 
-- [Fixed wing guide](https://github.com/iNavFlight/inav/wiki/3.-Fixed-wing-guide) if your going to use it in a fixed wing.
+- [Fixed wing guide](https://github.com/iNavFlight/ru_wiki/wiki/3.-Fixed-wing-guide) if your going to use it in a fixed wing.
 
-- [Hardware support map](https://github.com/iNavFlight/inav/wiki/Hardware-and-feature-support-map)
+- [Hardware support map](https://github.com/iNavFlight/ru_wiki/wiki/Hardware-and-feature-support-map)
 
 If you are migrating from INAV 1.1 to 1.2 you should also read these:
-* [Rates conversion for INAV 1.2](https://github.com/iNavFlight/inav/wiki/Rate-conversion-for-INAV-1.2)
-* [PID conversion for INAV 1.2](https://github.com/iNavFlight/inav/wiki/PID-conversion-from-pre-1.2-to-1.2)
+* [Rates conversion for INAV 1.2](https://github.com/iNavFlight/ru_wiki/wiki/Rate-conversion-for-INAV-1.2)
+* [PID conversion for INAV 1.2](https://github.com/iNavFlight/ru_wiki/wiki/PID-conversion-from-pre-1.2-to-1.2)
