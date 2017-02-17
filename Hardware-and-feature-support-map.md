@@ -1,6 +1,6 @@
 ## Hardware support map ##
 
-This is default, if you download and compile your own firmware you can example add NAZA gps if you example remove ublox gps. 
+В этой таблице приведены датчики и свойства поддерживаемые по-умолчанию на различных полетных контроллерах. По желанию, вы можете скачать исходники и перекомпилировать прошивку под свои нужды, включив, например NAZA gps вместо UBLOX gps и т.д. 
 
 | Feature       | NAZE | CC3D | CC3D OPBL | RMDO | SPARKY | SP RACING F3 | SP RACING F3EVO | FURY F3 | RC EXPLORER F3 |       COLIBRI RACE | ANYFC | REVO | BLUEJAY F4 |
 |---------------|:----:|:----:|:---------:|:----:|:------:|:----------:|:-------------:|:------:|:------------:|:------------:|:-----:|:----:|:----------|
