@@ -10,9 +10,9 @@ INAV это ответвление проекта Cleanflight, в котором
 
 - [Калибровка сенсоров](https://github.com/iNavFlight/ru_wiki/wiki/4.-%D0%9A%D0%B0%D0%BB%D0%B8%D0%B1%D1%80%D0%BE%D0%B2%D0%BA%D0%B0-%D1%81%D0%B5%D0%BD%D1%81%D0%BE%D1%80%D0%BE%D0%B2)
 
-- [Инструкция для мультироторов](https://github.com/iNavFlight/ru_wiki/wiki/2.-Гайд-по-мультироторам) if your going to use it in a multirotor.
+- [Инструкция для мультироторов](https://github.com/iNavFlight/ru_wiki/wiki/2.-Гайд-по-мультироторам)
 
-- [Раздел по летающему крылу](https://github.com/iNavFlight/ru_wiki/wiki/3.-Fixed-wing-guide) если собираетесь использовать данную прошивку на летающем крыле.
+- [Раздел по самолетам](https://github.com/iNavFlight/ru_wiki/wiki/3.-%D0%93%D0%B0%D0%B9%D0%B4-%D0%BF%D0%BE-%D1%81%D0%B0%D0%BC%D0%BE%D0%BB%D0%B5%D1%82%D0%B0%D0%BC-(Fixed-wing))
 
 - [Карта поддерживаемого оборудования](https://github.com/iNavFlight/ru_wiki/wiki/Hardware-and-feature-support-map)
 
