@@ -12,7 +12,7 @@ INAV это ответвление проекта Cleanflight, в котором
 
 - [Инструкция для мультироторов](https://github.com/iNavFlight/ru_wiki/wiki/2.-Гайд-по-мультироторам)
 
-- [Раздел по самолетам](https://github.com/iNavFlight/ru_wiki/wiki/3.-%D0%93%D0%B0%D0%B9%D0%B4-%D0%BF%D0%BE-%D1%81%D0%B0%D0%BC%D0%BE%D0%BB%D0%B5%D1%82%D0%B0%D0%BC-(Fixed-wing))
+- [Инструкция для самолетов](https://github.com/iNavFlight/ru_wiki/wiki/3.-%D0%93%D0%B0%D0%B9%D0%B4-%D0%BF%D0%BE-%D1%81%D0%B0%D0%BC%D0%BE%D0%BB%D0%B5%D1%82%D0%B0%D0%BC-(Fixed-wing))
 
 - [Карта поддерживаемого оборудования](https://github.com/iNavFlight/ru_wiki/wiki/Hardware-and-feature-support-map)
 
