@@ -101,29 +101,32 @@ PPM Приемник. Это рекомендуемая конфигурация
 
 * Стик газа (Throttle) от себя - значение канала увеличивается
 * Стик руля направления (Rudder) отклонятся вправо - значение канала увеличивается
-* Pitch (Elevator) stick push away - значение канала увеличивается
-* Roll (Ailerons) stick right - значение канала увеличивается
+* Стик руля высоты (Elevator) от себя - значение канала увеличивается
+* Стик элеронов (Ailerons) отклонятся вправо - значение канала увеличивается
 
-Also use subtrim to get center value of 1500us and use travel adjustment to get at lowest value 1000us and highest 2000us when moving sticks.
-
-Переходим на закладку Receiver и смотрим, что каналы шевелятся в соответствии с настройками аппаратуры и движении стиков.
+Кроме этого можно использовать саб-триммеры для получения нейтральных значений равных 1500us и расходов от 1000us до 2000us при движении стиков.
 
 ![Receiver](http://s8.hostingkartinok.com/uploads/images/2017/02/b2199bbbb760c7c7c1b3699c89cc4883.png)
 
-On the Modes tab set up the flight modes according to the position of the AUX channels. For example, if you have a 3pos switch for the AUX1 you can get at minimum the following:
+На вкладке Modes настраиваются желаемые полетные режимы и их включение в зависимости от AUX каналов. Например трехпозиционный переключатель, на AUX1 можно настроить под такие полетные режимы:
 
-- minimum channel value - do not select any mode - only gyros will work. The hand launch take off in this mode is excellent.
-- middle value - Angle or Horizon.
-- maximum value - RTH+Angle (or RTH+Horizon). Return to home with stabilization.
+* минимальное значение в канале - никакой режим не выбран - будет использоваться базовая стабилизация без удержания горизонта.
+* среднее значение - Angle или Horizon.
+* максимальное значение - RTH. Возврат домой со стабилизацией.
 
 ![Flight modes](http://s8.hostingkartinok.com/uploads/images/2017/02/60c42df3c50ead25347f0252b51f55da.png)
 
 ### Failsafe
 
-See here for RTH failsafe https://github.com/iNavFlight/ru_wiki/wiki/%5BWiP%5D-Quick-setup-guide#4-setting-up-failsafe-with-return-to-home
-[Failsafe](http://s8.hostingkartinok.com/uploads/images/2017/02/f91f666e2b97dce17462bb6534592519.png)
+Для подробностей о failsafe читаем [здесь](https://github.com/iNavFlight/inav/wiki/Failsafe)
 
-For more information check the [failsafe](https://github.com/iNavFlight/inav/blob/master/docs/Failsafe.md) page
+Начиная с iNav 1.6 настройка failsafe стала простой и более чем прозрачной. Для работы этой функции необходимо следующее:
+* настроить приемник так, чтобы он не выдавал никаких сигналов при выключенном передатчике
+* или назначить на положение одного из AUX каналов режим Failsafe и сделать так, чтобы при выключенном передатчике этот канал приводил к срабатыванию Failsafe.
+
+Не забываем установить желаемое поведение ЛА в режиме failsafe. На сриншоте внизу настроен возврат домой.
+
+![Failsafe](http://s8.hostingkartinok.com/uploads/images/2017/02/f91f666e2b97dce17462bb6534592519.png)
 
 ### Motors
 
@@ -148,6 +151,30 @@ Turn the tail to the left, and the Rudder should go to the left. Otherwise switc
 After this stick movement should also move servos the correct way. (General rules: Elevator stick down - elevator goes up, Aileron stick to the left - left aileron is up, right aileron is down, Rudder stick to the left, rudder goes to the left)
 
 Attention! all the endpoints, neutrals, trimmers should be done on this tab, not in transmitter!
+
+
+###PID/PIFF Settings
+
+The default PID settings that are set using Presets tab are a good starting point but usually you may need to chnge them if you want yor plane to fly really stable. Here are my PIFF settings for a small 800mm flying wing - EPP Rainbow. 
+![My PID settings](http://s8.hostingkartinok.com/uploads/images/2017/02/317e88fbcaee882142291b81260a5e3d.png)
+
+DigitalEntity wrote about the PIFF controller setup procedure the following, I have nothing to add:
+
+If you have inflight adjustments - this will be easier for you. I tuned like this:
+
+0) Fly ANGLE mode, LOS, calm day. Started with these PIFFs: P=5, I=10, D/FF = 20
+
+1) Give hard roll command, watch how plane executes it. It should be smooth from start to finish, without (or with minimal) oscillation at the end of the roll, without much wobble. If it oscillates at the end of maneuver - reduce FF; if it starts fast, then slows down and after a moment pushes it further - that's indication of too low FF
+
+2) Repeat for pitch
+
+3) I dialed up FF as much as possible until I started to get oscillations at the end of maneuver and backed about 20%
+
+4) If it doesn't reach commanded angle - increase I-gain (best verifiable with OSD indication for roll/pitch angles
+
+5) Wait for some wind (to get some turbulence)
+
+6) Dial up P to fight turbulence better. In ANGLE mode I+FF will keep aircraft nice and level, but P will improve turbulence handling. WARNING - increasing P will cause much more active servos and reduce their life expectancy.
 
 ### Recommended power layout
 
@@ -188,7 +215,7 @@ Serial speed settings
 `#define BAUDRATE 115200`
 
 The screenshot of the MWOSD configuration is shown below:
-![MWOSD config](http://s8.hostingkartinok.com/uploads/images/2016/02/17582422170a13c2169af18d16623129.png)
+![MWOSD config](http://s8.hostingkartinok.com/uploads/images/2017/02/57085e4054b03a4ee52179224bc5f337.png)
 
 Watch this demo video of the iNAV flight and RTH function:
 
