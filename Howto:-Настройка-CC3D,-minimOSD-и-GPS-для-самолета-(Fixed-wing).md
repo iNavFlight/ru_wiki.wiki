@@ -130,51 +130,48 @@ PPM Приемник. Это рекомендуемая конфигурация
 
 ### Motors
 
-After this follow to the Motors tab, rock your plane and notice what levels are moving depending on PITCH, ROLL and YAW angles. You can remember it or write it down. ROLL - 4,5; PITCH - 3, YAW - 6.
+Переходим к настройке серв. Сначала находясь на вкладке Motors крутим самолетом и обращаем внимание какие ползуны меняются в зависимости от наклонов по PITCH, ROLL и YAW. На этой вкладке это будут ROLL - 4,5; PITCH - 3, YAW (если есть) - 6.
 
 ![Motors tab](http://s8.hostingkartinok.com/uploads/images/2017/02/6996d5db9400c8d5330fc10bde0817a8.png)
 
-Turn on your transmitter, switch to the Angle or Horizon flight mode and follow the Servos tab.
+Далее включаем на передатчике режим Angle или Horizon и переходим на вкладку Servos.
 
-### Servo setup
+### Настройка серв
 
 ![Servo tab](http://s8.hostingkartinok.com/uploads/images/2017/02/baafb90dc93d5553a945b684dd2f4ac8.png)
 
-Here you need to be very attentive. In this tab you set up endpoints, neutral, rates and reverse for stabilization modes. Servo numbering in the tab starts from 0!
+На этой вкладке устанавливаются расходы, реверсы серв. Их нумерация начинается с 0!
 
-For the Elevator, tilt the plane's tail down, and the Elevator should go down. If the elevator goes up, then you need to set the Rate (the right-most drop down list) Servo 2 with negative sign.
+Для сервы РВ, наклоняем хвост вниз, РВ должен должен опуститься. Если же РВ поднимается, то необходимо установить Rate (самый правый выпадающий список) Servo 2 с отрицательным знаком. 
 
-Tilt the left wing down. Left Aileron should go down and right one should go up. If it is not so, then put negative Rate values for Servo 3 and Servo 4 (if your ailerons are connected by means of Y-cable, than you can change the settings for only one Servo or connect the Y-cable to other Servo out). 
+Наклоняем левое крыло вниз. Левый элерон должен должен опуститься вниз, а правый подняться вверх. Если что-то не так, то исправляем установкой отрицательных Rate для Servo 3 и Servo 4 (если элероны подключены к одному каналу через Y-кабель, то достаточно поменять настройку только одного из каналов). 
 
-Turn the tail to the left, and the Rudder should go to the left. Otherwise switch the Servo 5 Rate to negative.
+Далее отводим хвост влево, руль направления должен отклониться влево. Если не так, то устанавливаем отрицательный Rate для Servo 5.
 
-After this stick movement should also move servos the correct way. (General rules: Elevator stick down - elevator goes up, Aileron stick to the left - left aileron is up, right aileron is down, Rudder stick to the left, rudder goes to the left)
+Кроме этого, движение стиков передатчика должно правильно отражаться на движении рулей (Основные правила: стик руля высоты (Elevator) на себя - руль высоты поднимается, стик элеронов (Aileron) влево - левый элерон поднимается, правый элерон опускается, стин руля направления (Rudder) влево - руль направления отклоняется влево)
 
-Attention! all the endpoints, neutrals, trimmers should be done on this tab, not in transmitter!
+ВНИМАНИЕ! все конечные точки, нейтрали, триммеры настраиваются на той вкладке. Не в передатчике!
 
+###PID/PIFF Настройки
 
-###PID/PIFF Settings
-
-The default PID settings that are set using Presets tab are a good starting point but usually you may need to chnge them if you want yor plane to fly really stable. Here are my PIFF settings for a small 800mm flying wing - EPP Rainbow. 
+Настройки PID/PIFF которые устанавливаются по-умолчанию при помощи Presets являются неплохой отправной точкой для настройки. Однако, для того, чтобы получить стабильный и плавный полет ЛА необходимо уделить некоторое время настройке PID/PIFF регулятора. На скрине ниже приведены коэффициенты для моего 800mm крыла - EPP Rainbow. 
 ![My PID settings](http://s8.hostingkartinok.com/uploads/images/2017/02/317e88fbcaee882142291b81260a5e3d.png)
 
-DigitalEntity wrote about the PIFF controller setup procedure the following, I have nothing to add:
+DigitalEntity пишет о настройке PIFF контроллера следующее (вольный перевод с английского):
 
-If you have inflight adjustments - this will be easier for you. I tuned like this:
+Желательно для настройки применять inflight adjustments - это намного облегчит процедуру. Сам процесс заключается в следующем:
 
-0) Fly ANGLE mode, LOS, calm day. Started with these PIFFs: P=5, I=10, D/FF = 20
+0) Летаем в режиме ANGLE, визуально, в спокойный безветренный день. Начинаем со следующих значений PIFFs: P=5, I=10, D/FF = 20
 
-1) Give hard roll command, watch how plane executes it. It should be smooth from start to finish, without (or with minimal) oscillation at the end of the roll, without much wobble. If it oscillates at the end of maneuver - reduce FF; if it starts fast, then slows down and after a moment pushes it further - that's indication of too low FF
+1) Даем резкую команду roll с пульта, и смотрим как самолет ее выполняет. Движение самолета должно быть плавным от начала до конца маневра, без (или с минимальными) осцилляций в начале и в конце "бочки", без раскачек. Если самолет раскачивается в конце маневра - уменьшаем FF; Если самолет начинает выполнять маневр быстро, а затем замедляется и снова продолжает движение, как бы рывками - это значит, что FF слишком мало.
 
-2) Repeat for pitch
+2) Повторяем то же самое для pitch
 
-3) I dialed up FF as much as possible until I started to get oscillations at the end of maneuver and backed about 20%
+3) Как правило, можно увеличить FF так, чтобы появились осцилляции в конце маневра, а затем уменьшить FF на 20%
 
-4) If it doesn't reach commanded angle - increase I-gain (best verifiable with OSD indication for roll/pitch angles
+4) Если самолет не достигает заданного угла - нужно увеличить коэффициент I
 
-5) Wait for some wind (to get some turbulence)
-
-6) Dial up P to fight turbulence better. In ANGLE mode I+FF will keep aircraft nice and level, but P will improve turbulence handling. WARNING - increasing P will cause much more active servos and reduce their life expectancy.
+5) Кроме этого, подстройку параметров нужно произвести и в ветреную погоду. Увеличиваем P для лучшего парирования порывов ветра. ПРЕДУПРЕЖДЕНИЕ - увеличение P приводит к более активному использованию и, соответственно, износу серв.
 
 ### Recommended power layout
 
