@@ -1,4 +1,4 @@
-# Overview
+# Описание
 
 iNav поддерживает автономный полёт используя навигационные точки. In order to use this capability, it is also necessary to utilise and configure some supporting technologies, including:
 
@@ -9,7 +9,7 @@ This wiki topic describes the software currently available and some of the telem
 
 The MSP (MultiWii Serial Protocol) messages defining mission navigation are [documented](https://docs.google.com/document/d/16ZfS_qwc-rJeA7N5Tx0DA6wtgxl6HdGgaz-jE3lHBWs). This message set is supported by the **ezgui** and **mwp** ground stations.
 
-# Ground Control Stations
+# Станция наземного контроля (Ground Control Stations)
 
 Currently there are two GCS applications widely used for iNav mission management, [ezgui](http://ez-gui.com/) (Android) and [mwp](https://github.com/stronnag/mwptools) (Linux). In future, other options may become available, particularly as the MAVLink protocol becomes supported by iNav. However, MAVLink based tools will only provide monitoring.
 
