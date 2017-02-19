@@ -5,9 +5,8 @@
  - [Начало работы с iNAV](/iNavFlight/ru_wiki/wiki/1.-Начало-работы-с--iNav)
  - [Руководство по мультироторам](/iNavFlight/ru_wiki/wiki/2.-Гайд-по-мультироторам)
  - [Руководство по самолетам](/iNavFlight/ru_wiki/wiki/3.-Гайд-по-самолетам-(Fixed-wing))
- - [YouTube video guides](/iNavFlight/inav/wiki/YouTube-video-guides)
- - [Настройки по-умолчанию для различных типов летательных аппаратов](/iNavFlight/ru_wiki/wiki/In-progress:-Default-values-for-different-type-of-aircrafts)
  - [Failsafe](/iNavFlight/ru_wiki/wiki/9.-Failsafe)
+ - [YouTube video guides](/iNavFlight/inav/wiki/YouTube-video-guides)
 
 # Настройка сенсоров и калибровка
 
