@@ -1,6 +1,6 @@
 # Overview
 
-iNav supports autonomous flight using waypoints. In order to use this capability, it is also necessary to utilise and configure some supporting technologies, including:
+iNav поддерживает автономный полёт используя навигационные точки. In order to use this capability, it is also necessary to utilise and configure some supporting technologies, including:
 
 * A GCS (Ground Control Station). The GCS will typically provide functions to create waypoint (WP) missions, upload WP missions to the flight controller (FC), validate the mission, execute the mission and log the mission;
 * Telemetry Hardware. In order to transfer the mission to the FC and monitor the mission in real time during mission execution it is necessary to install and configure a telemetry system between the GCS and the multicopter.
@@ -17,9 +17,9 @@ Currently there are two GCS applications widely used for iNav mission management
 
 ## EZGui (Android)
 
-ezgui can be downloaded from the [Google Play store](https://play.google.com/store/apps/details?id=com.ezio.multiwii&hl=en_GB). There is a free version and a (very reasonably priced) paid-for version with additional functionality. The application is not open source. 
+ezgui можно загрузить отсюда: [Google Play store](https://play.google.com/store/apps/details?id=com.ezio.multiwii&hl=en_GB). Это бесплатное ПО, однако для использования всеми функциями программы, желательно приобрести (за символическую плату) разблокировку допфункций. Программа не опенсорсная. 
 
-A basic tutorial for EZ-GUI and iNav mission setup is available [here](https://quadmeup.com/inav-cleanflight-learned-how-to-do-missions/).
+Базовые функции программы EZ-GUI и примеры установки миссий в iNav описаны [здесь](https://quadmeup.com/inav-cleanflight-learned-how-to-do-missions/).
 
 There is a [RC Groups support forum](http://www.rcgroups.com/forums/showthread.php?t=2511917)
 
