@@ -1,10 +1,10 @@
 # [Home](/iNavFlight/ru_wiki/wiki)
 
-# Getting Started
+# Начинаем работать с iNAV
 
- - [Getting started with iNav](/iNavFlight/ru_wiki/wiki/Getting-started-with-iNav)
- - [Multirotor guide](/iNavFlight/ru_wiki/wiki/Multirotor-guide)
- - [Fixed-Wing Guide](/iNavFlight/ru_wiki/wiki/Fixed-wing-guide)
+ - [Начало работы с iNAV](/iNavFlight/ru_wiki/wiki/1.-Начало-работы-с--iNav)
+ - [Руководство по мультироторам](/iNavFlight/ru_wiki/wiki/2.-Гайд-по-мультироторам)
+ - [Руководство по самолетам](/iNavFlight/ru_wiki/wiki/Fixed-wing-guide)
  - [YouTube video guides](/iNavFlight/ru_wiki/wiki/YouTube-video-guides)
  - [Default values for different type of aircrafts](/iNavFlight/ru_wiki/wiki/Default-values-for-different-type-of-aircrafts)
  - [Failsafe](/iNavFlight/ru_wiki/wiki/Failsafe)
