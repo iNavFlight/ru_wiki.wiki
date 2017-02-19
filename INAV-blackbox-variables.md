@@ -1,3 +1,5 @@
+> Небольшое замечание по просмотру логов из прошивок, начиная с 1.6 альфа: Если ваш лог выглядит странным и в нём ГИРО как буд-то сошёл с ума, попробуйте использовать просмотрщик логов БетаФлай. В текущей версии просмотрщика Клинфлай и айНАВ не корректно могут отображаться данные гироскопа.>
+
 Blackbox is a valuable tool for analyzing the flight dynamics of our airborne vehicles and as such it can be useful for troubleshooting and debugging purposes.
 
 In INAV we use a set of specific variables, each variable may contain multiple arrays, for example - navPos[0-2]. 
