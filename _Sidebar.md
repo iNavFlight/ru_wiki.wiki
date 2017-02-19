@@ -4,36 +4,32 @@
 
  - [Начало работы с iNAV](/iNavFlight/ru_wiki/wiki/1.-Начало-работы-с--iNav)
  - [Руководство по мультироторам](/iNavFlight/ru_wiki/wiki/2.-Гайд-по-мультироторам)
- - [Руководство по самолетам](/iNavFlight/ru_wiki/wiki/Fixed-wing-guide)
- - [YouTube video guides](/iNavFlight/ru_wiki/wiki/YouTube-video-guides)
- - [Default values for different type of aircrafts](/iNavFlight/ru_wiki/wiki/Default-values-for-different-type-of-aircrafts)
- - [Failsafe](/iNavFlight/ru_wiki/wiki/Failsafe)
+ - [Руководство по самолетам](/iNavFlight/ru_wiki/wiki/3.-Гайд-по-самолетам-(Fixed-wing))
+ - [YouTube video guides](/iNavFlight/inav/wiki/YouTube-video-guides)
+ - [Настройки по-умолчанию для различных типов летательных аппаратов](/iNavFlight/inav/wiki/In-progress:-Default-values-for-different-type-of-aircrafts)
+ - [Failsafe](/iNavFlight/ru_wiki/wiki/9.-Failsafe)
 
-# Sensors setup and calibration
+# Настройка сенсоров и калибровка
 
- - [Sensor auto detection and Hardware Failure detection](/iNavFlight/ru_wiki/wiki/Sensor-auto-detect-and-hardware-failure-detection)
- - [Sensor calibration](/iNavFlight/ru_wiki/wiki/Sensor-calibration)
- - [GPS and Compass setup](/iNavFlight/ru_wiki/wiki/GPS--and-Compass-setup)
-
-
-# Additional infomation
+ - [Автоопределение сенсоров и проблем с оборудованием](/iNavFlight/ru_wiki/wiki/Sensor-auto-detect-and-hardware-failure-detection)
+ - [Калибровка сенсоров](/iNavFlight/ru_wiki/wiki/4.-Калибровка-сенсоров)
+ - [GPS и настройка компаса](/iNavFlight/ru_wiki/wiki/5.-GPS--and-Compass-setup)
 
 
- - [iNav Missions / Waypoint flying](/iNavFlight/ru_wiki/wiki/iNavFlight-Missions)
- - [iNav CLI variables](/iNavFlight/ru_wiki/wiki/iNav-CLI-variables)
- - [iNav Flight modes](/iNavFlight/ru_wiki/wiki/Flight-modes)
- - [Usage of Servo Gimbal feature](/iNavFlight/ru_wiki/wiki/Connecting-a-Gimbal-to-iNav)
+# Дополнительная информация
 
 
-# Additional link
+ - [iNav Миссии / Полеты по точкам](/iNavFlight/ru_wiki/wiki/iNavFlight-Missions)
+ - [iNav переменные CLI](/iNavFlight/ru_wiki/wiki/iNav-CLI-variables)
+ - [iNav Полетные режимы](/iNavFlight/ru_wiki/wiki/Flight-modes)
+ - [Использование серво подвеса (Servo Gimbal)](/iNavFlight/ru_wiki/wiki/Connecting-a-Gimbal-to-iNav)
 
- - [Beeping and flashing error codes meaning](/iNavFlight/ru_wiki/wiki/Blinkenlights)
- - [Custom mixes for exotic setups](/iNavFlight/ru_wiki/wiki/Custom-mixes-for-exotic-setups)
- - [Developer info](/iNavFlight/ru_wiki/wiki/Developer-info)
- - [GPS Failsafe and Glitch Protection](/iNavFlight/ru_wiki/wiki/GPS-Failsafe-and-Glitch-Protection)
- - [INAV blackbox variables](/iNavFlight/ru_wiki/wiki/INAV-blackbox-variables)
- - [INAV MSP frames changelog](/iNavFlight/ru_wiki/wiki/INAV-MSP-frames-changelog)
- - [Lightweight Telemetry (LTM)](/iNavFlight/ru_wiki/wiki/Lightweight-Telemetry-(LTM))
- - [MSP Navigation Messages](/iNavFlight/ru_wiki/wiki/MSP-Navigation-Messages)
- - [PID Attenuation and scaling](/iNavFlight/ru_wiki/wiki/PID-Attenuation-and-scaling)
- - [Howto: CC3D flight controller, minimOSD and GPS for fixed wing](/iNavFlight/ru_wiki/wiki/Howto:-CC3D-flight-controller,-minimOSD-and-GPS-for-fixed-wing)
+
+# Дополнительные ссылки
+
+ - [Коды ошибок (бипы и мигание)](/iNavFlight/ru_wiki/wiki/Blinkenlights)
+ - [Кастомные микшеры для экзотических конфигураций](/iNavFlight/ru_wiki/wiki/Custom-mixes-for-exotic-setups)
+ - [Информация для разработчиков](/iNavFlight/ru_wiki/wiki/Developer-info)
+ - [GPS фейлсейф и защита от глитчей](/iNavFlight/ru_wiki/wiki/GPS-Failsafe-and-Glitch-Protection)
+ - [Переменные блекбокса INAV](/iNavFlight/ru_wiki/wiki/INAV-blackbox-variables)
+ - [Howto: CC3D полетный контроллер, minimOSD и GPS для самолета](/iNavFlight/ru_wiki/wiki/Howto:-Настройка-CC3D,-minimOSD-и-GPS-для-самолета-(Fixed-wing))
