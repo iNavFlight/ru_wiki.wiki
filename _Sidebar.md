@@ -5,6 +5,7 @@
  - [Начало работы с iNAV](/iNavFlight/ru_wiki/wiki/1.-Начало-работы-с--iNav)
  - [Руководство по мультироторам](/iNavFlight/ru_wiki/wiki/2.-Гайд-по-мультироторам)
  - [Руководство по самолетам](/iNavFlight/ru_wiki/wiki/3.-Гайд-по-самолетам-(Fixed-wing))
+ - [Карта поддерживаемого оборудования](https://github.com/iNavFlight/ru_wiki/wiki/Карта-поддерживаемого-оборудования)
  - [Failsafe](/iNavFlight/ru_wiki/wiki/9.-Failsafe)
  - [YouTube video guides](/iNavFlight/inav/wiki/YouTube-video-guides)
 
