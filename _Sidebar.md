@@ -27,7 +27,7 @@
 # Дополнительные ссылки
 
  - [Коды ошибок (бипы и мигание)](/iNavFlight/ru_wiki/wiki/Blinkenlights)
- - [Кастомные микшеры для экзотических конфигураций](/iNavFlight/ru_wiki/wiki/Custom-mixes-for-exotic-setups)
+ - [Кастомные микшеры для экзотических конфигураций](/iNavFlight/ru_wiki/wiki/Кастомные-микшеры-для-экзотических-конфигураций)
  - [Информация для разработчиков](/iNavFlight/ru_wiki/wiki/Developer-info)
  - [GPS фейлсейф и защита от глитчей](/iNavFlight/ru_wiki/wiki/GPS-Failsafe-and-Glitch-Protection)
  - [Переменные блекбокса INAV](/iNavFlight/ru_wiki/wiki/INAV-blackbox-variables)
