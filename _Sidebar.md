@@ -10,7 +10,7 @@
 
 # Настройка сенсоров и калибровка
 
- - [Автоопределение сенсоров и определение проблем с оборудованием](/iNavFlight/ru_wiki/wiki/Sensor-auto-detect-and-hardware-failure-detection)
+ - [Автоопределение сенсоров и определение проблем с оборудованием](/iNavFlight/ru_wiki/wiki/Автоопределение-сенсоров-и-определение-проблем-с-оборудованием)
  - [Калибровка сенсоров](/iNavFlight/ru_wiki/wiki/4.-Калибровка-сенсоров)
  - [GPS и настройка компаса](/iNavFlight/ru_wiki/wiki/5.-GPS--and-Compass-setup)
 
