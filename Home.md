@@ -6,13 +6,13 @@ INAV это ответвление проекта Cleanflight, в котором
 
 ##Эти страницы ОБЯЗАТЕЛЬНЫ к прочтению
 
-- [Начало работы с iNav](https://github.com/iNavFlight/ru_wiki/wiki/1.-%D0%9D%D0%B0%D1%87%D0%B0%D0%BB%D0%BE-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B-%D1%81--iNav)
+- [Начало работы с iNav](https://github.com/iNavFlight/ru_wiki/wiki/1.-Начало-работы-с--iNav)
 
-- [Калибровка сенсоров](https://github.com/iNavFlight/ru_wiki/wiki/4.-%D0%9A%D0%B0%D0%BB%D0%B8%D0%B1%D1%80%D0%BE%D0%B2%D0%BA%D0%B0-%D1%81%D0%B5%D0%BD%D1%81%D0%BE%D1%80%D0%BE%D0%B2)
+- [Калибровка сенсоров](https://github.com/iNavFlight/ru_wiki/wiki/4.-Калибровка-сенсоров)
 
 - [Инструкция для мультироторов](https://github.com/iNavFlight/ru_wiki/wiki/2.-Гайд-по-мультироторам)
 
-- [Инструкция для самолетов](https://github.com/iNavFlight/ru_wiki/wiki/3.-%D0%93%D0%B0%D0%B9%D0%B4-%D0%BF%D0%BE-%D1%81%D0%B0%D0%BC%D0%BE%D0%BB%D0%B5%D1%82%D0%B0%D0%BC-(Fixed-wing))
+- [Инструкция для самолетов](https://github.com/iNavFlight/ru_wiki/wiki/3.-Гайд-по-самолетам-(Fixed-wing))
 
 - [Карта поддерживаемого оборудования](https://github.com/iNavFlight/ru_wiki/wiki/Карта-поддерживаемого-оборудования)
 
