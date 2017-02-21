@@ -16,6 +16,8 @@ INAV это ответвление проекта Cleanflight, в котором
 
 - [Карта поддерживаемого оборудования](https://github.com/iNavFlight/ru_wiki/wiki/Карта-поддерживаемого-оборудования)
 
+- [1.6 Release notes (RUS)](https://github.com/iNavFlight/ru_wiki/wiki/1.6-Release-notes-(RUS))
+
 Если вы переходите с прошивки INAV 1.1 на 1.2 прочитайте эти разделы:
 * [Rates conversion for INAV 1.2](https://github.com/iNavFlight/ru_wiki/wiki/Rate-conversion-for-INAV-1.2)
 * [PID conversion for INAV 1.2](https://github.com/iNavFlight/ru_wiki/wiki/PID-conversion-from-pre-1.2-to-1.2)
