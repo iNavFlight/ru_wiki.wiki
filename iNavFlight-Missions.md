@@ -99,9 +99,13 @@ Openlrsng can be combined with bluetooth devices at GCS, so you could connect to
 
 A great number of compatible openlrsng devices can be found, from Hobbyking (UHF/LRS orangerx) to ebay and other suppliers.
 
-## Other solutions
+## Другие советы
 
 Other solutions include Dragonlink. Contributions to the wiki solicited!
+В свежих прошивках появилась возможность сохранения маршрута в энергонезависимую память контроллера.
+После загрузки маршрута с помощью кабеля или других средств, описанных выше, необходимо сохранить маршрут
+комбинацией стиков только потом отключать батарею. Перед полётом, после подключения батареи необходимо считать маршрут из памяти ПК, так же комбинацией стиков. Комбинации указаны ниже на изображении:
+![комбинация стиков](http://s020.radikal.ru/i718/1702/4b/95f9a0fb85f2.png)
 
 # Telemetry Protocols
 
