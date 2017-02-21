@@ -32,4 +32,4 @@
  - [Информация для разработчиков](/iNavFlight/ru_wiki/wiki/Developer-info)
  - [GPS фейлсейф и защита от глитчей](/iNavFlight/ru_wiki/wiki/GPS-Failsafe-and-Glitch-Protection)
  - [Переменные блекбокса INAV](/iNavFlight/ru_wiki/wiki/INAV-blackbox-variables)
- - [Howto: CC3D полетный контроллер, minimOSD и GPS для самолета](/iNavFlight/ru_wiki/wiki/Howto:-Настройка-CC3D,-minimOSD-и-GPS-для-самолета-(Fixed-wing))
+ - [Howto: CC3D полетный контроллер, minimOSD и GPS для самолета](/iNavFlight/ru_wiki/wiki/Howto-Настройка-CC3D,-minimOSD-и-GPS-для-самолета-(Fixed-wing))
