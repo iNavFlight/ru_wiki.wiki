@@ -20,7 +20,7 @@
 
 
  - [Миссии в iNav / Полеты по точкам](/iNavFlight/ru_wiki/wiki/iNavFlight-Missions)
- - [Переменные CLI в iNav](/iNavFlight/ru_wiki/wiki/iNav-CLI-variables)
+ - [Переменные CLI в iNav](/iNavFlight/ru_wiki/wiki/6.-iNav-CLI-variables)
  - [Полетные режимы iNav](/iNavFlight/ru_wiki/wiki/8.-Полётные-режимы)
  - [Использование серво подвеса (Servo Gimbal)](/iNavFlight/ru_wiki/wiki/Connecting-a-Gimbal-to-iNav)
 
