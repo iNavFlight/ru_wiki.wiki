@@ -1,41 +1,40 @@
-### Description of PIFF controller:
+### Описание PIFF контроллера:
 
-Link to [inavflight article](http://inavflight.com/news/pages/2017/02/14/PIFF-controller.html)
+Ссылка на [статью на inavflight](http://inavflight.com/pages/2017/02/14/PIFF-controller_RU.html)
 
-###  Method 1.
+###  Метод 1.
 
-Tune for maximum performance.  
-Have the FF-gain do most of the work steering the airplane, leaving only P and I controller to fight turbulence and drift.  
+Настройка для максимальной эффективности.  
+Позволим FF-коэффициенту выполнять всю работу по управлению самолетом, оставив ПИ контроллер для борьбы с турбулентностью и дрифтом.  
 
-**1: Figure out the maximum rates your airplane can do, both for rolling, loops and yaw turn**
+**1: Определяем максимальные скорости отработки по roll, pitch, yaw на которые способен ваш самолет**
 
-* Fly in passthrough mode, have some way of recording the flight, blackbox, video camera or both. Do hard roll, hard loops and one 360deg yaw turn. ( Use full stick on all )
+* Летая в режиме passthrough, запишите ваш полет на видео и/или blackbox. Во время полета выполните несколько резких петель, бочек и разворотов на 360 градусов по yaw. (При этом используем максимальные отклонения рулей)
 
-* Note down the maximum rates, typical 360deg/s on roll, 100deg/s on pitch and 60deg/s yaw.  
-Enter these values as your rates in configurator.  
+* Определите максимальные скорости, обычно выходит что-то типа 360deg/s по roll, 100deg/s по pitch и 60deg/s по yaw. Вводим эти значения в конфигураторе в поля maximum rates.  
 
-**2: Zero out P and I gain on Roll, Pitch and YAW controller. Increase FF-gain(D-gain) untill you get 90% of full servo throw when having sticks at full throw.**
+**2: Установите в 0 P и I коэффициенты PIFF контроллера для Roll, Pitch и YAW. Увеличивайте FF-коэффициент (это D в конфигураторе) пока вы не получите 90% от максимального отклонения серв при полных отклонениях стиков.**
 
-* This is so the FF-gain does most of the work turning the airplane, but leaving some for the P and I gain to work with.  
-Now add example 10 P-gain and 15 I-gain to Roll, Pitch and Yaw axis.
+* Благодаря этому у FF-составляющей будет "поле" для деятельности при управлении самолетом, в то же время останется еще чуть-чуть для работы P и I составляющих.  
+Теперь установите, скажем, 10 для P-коэффициента и 15 для I для Roll, Pitch и Yaw.
 
-**3: Go out and fly in acro mode.**
+**3: Проверка в поле. Режим acro.**
 
-* If airplane drifts to one side or up and down add I-gain to the axis it drifts in.
-* If you want more stabiliation against wind try and add more P-gain.
+* Если самолет склонен к дрифту в одну из сторон, вверх или вниз, увеличьте коэффициент I для той оси, по которой имеется дрифт.
+* Если хотите получить лучшую стабилизацию при порывах ветра, то увеличивайте P-коэффициент.
 
-**4: Want to calm your airplane down? Now is the time to reduce rates to fit your needs.**
+**4: Хотите, чтоб самолет был по-спокойнее? Время уменьшить максимальные скорости (rates) в соответствии с вашими требованиями.**
 
-* Note: Yes it`s normal to get reduced servo throw when reducing rates at this point, if you got full servo throw at this stages you would overshoot the target deg/s you wanted.
+* Примечание: Это в порядке вещей, что уменьшая rates уменьшаются и максимальные отклонения рулей. Если у вас будут выставлены максимальные углы отклонения рулевых поверхностей, то будет иметь место перерегулирование или даже невозможность достижения требуемой угловой скорости.
 
-**5: Tune Angle / Horizon mode**
+**5: Настройка режимов Angle/Horizon**
 
-* Enter `Angle` mode, if aircraft doesnt fly straight and level you need to trim you board aligment.
-* If your unhappy with amount of maximum bank angle / pitch angle, adjust them in CLI, max_angle_inclination_rll and max_angle_inclination_pit. ( Be aware of you want the same amount of maximum angle for poshold / althold you will also need to increase theyr values in [CLI](https://github.com/iNavFlight/inav/blob/master/docs/Cli.md))
-* If you unhappy with the strenght of the Angle mode, example it yerks itself to quick up to level, adjust P-gain of the level controller.
+* Включите в полете режим `Angle`, если самолет не летит прямо, то необходимо проверить установку полетного контроллера и триммирование углов установки.
+* Если вас не устраивают максимальные углы при кренах, наборе высоты измените их в CLI - параметры max_angle_inclination_rll и max_angle_inclination_pit. (Если вам нужны такие же величины максимальных углов для режимов  poshold / althold вам необходимо увеличить и их значения в [CLI](https://github.com/iNavFlight/inav/blob/master/docs/Cli.md))
+* Если вас не устраивает то как самолет "держит" горизонт, например он резко выполняет выравнивание или наоборот - слишком плавно, отрегулируйте P-коэффициент level контроллера.
 
-### Other tuning tips:
+### Другие подсказки:
 
-* Setup your TPA correctly. [PID Attenuation and scaling](https://github.com/iNavFlight/inav/wiki/PID-Attenuation-and-scaling)
+* Настройте правильно TPA. [Ослабление и масштабирование PID](https://github.com/iNavFlight/inav/wiki/PID-Attenuation-and-scaling)
 
-* If your plane over corrects when RTH is engaged, try increasing "nav_navr_p" and/or increasing "nav_navr_i". Good values to start: "set nav_navr_p = 50"; "set nav_navr_i = 5". Also you can lower "nav_navr_d". The behaviour of the plane is very different with or w/o wind, so it is necessary to test and tweak parameters in both scenarios.
+* Если самолет во время RTH летит домой не по прямой, попробуйте увеличить "nav_navr_p" и/или увеличить "nav_navr_i". Хорошо подходят для начала значения: "set nav_navr_p = 50"; "set nav_navr_i = 5". Также можно уменьшить "nav_navr_d". Поведение самолета очень отличается с/без ветра, поэтому необходимо подстраивать параметры для обоих случаев.
