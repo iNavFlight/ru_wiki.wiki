@@ -33,4 +33,4 @@
  - [GPS фейлсейф и защита от глитчей](/iNavFlight/ru_wiki/wiki/GPS-Failsafe-and-Glitch-Protection)
  - [Переменные блекбокса INAV](/iNavFlight/ru_wiki/wiki/INAV-blackbox-variables)
  - [Howto: CC3D полетный контроллер, minimOSD и GPS для самолета](/iNavFlight/ru_wiki/wiki/Howto-Настройка-CC3D,-minimOSD-и-GPS-для-самолета-(Fixed-wing))
- - [](https://github.com/iNavFlight/ru_wiki/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-PIFF-%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D0%BB%D0%B5%D1%80%D0%B0-%D0%B4%D0%BB%D1%8F-%D1%81%D0%B0%D0%BC%D0%BE%D0%BB%D0%B5%D1%82%D0%B0)
+ - [Настройка PIFF контроллера для самолета](https://github.com/iNavFlight/ru_wiki/wiki/Настройка-PIFF-контроллера-для-самолета)
