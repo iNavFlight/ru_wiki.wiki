@@ -77,9 +77,11 @@ Bluetooth is the easiest solution to get working with minimal effort. A cheap HC
 
 3DR radios operate in the regionally unlicensed 433MHz and 900MHz bands. They are widely available from online retailers. Detailed documentation is available at from [Ardupilot.org](http://ardupilot.org/copter/docs/common-3dr-radio-advanced-configuration-and-technical-information.html). The standard 3DR firmware is designed for the MAVLink protocol; there is a fork of the firmware available for the MSP (Multiwii Serial Protocol) used by iNav https://github.com/stronnag/SiK-MSP.
 
-3DR is a medium range technology, up to at least 1km. Range is somewhat dependent on baud rate and is [well documented](http://ardupilot.org/copter/docs/common-3dr-radio-advanced-configuration-and-technical-information.html)
+*На данный момент опробованы модули 3DR 915mHz V2, с прошивкой MawLink, однако с конфигуратором iNAV (и с наземкой Ez-Gui) они нормально заработали только при активации протокола MSP [Сообщение на форуме](http://forum.rcdesign.ru/f123/thread443443-125.html#post7189475).
 
-Advanced configuration for 3DR [is detailed at the end of this wiki page](https://github.com/iNavFlight/ru_wiki/wiki/iNavFlight-Missions#3dr-1).
+3DR технология средней дистанции, возможна связь до 1км. Расстояние зависит от настроек модулей, подробнее: [здесь](http://ardupilot.org/copter/docs/common-3dr-radio-advanced-configuration-and-technical-information.html)
+
+Расширенные настройки для 3DR [is detailed at the end of this wiki page](https://github.com/iNavFlight/ru_wiki/wiki/iNavFlight-Missions#3dr-1).
 
 ## ESP8266
 
@@ -117,7 +119,6 @@ Other solutions include Dragonlink. Contributions to the wiki solicited!
 # Протоколы телеметрии
 
 Данные, передающиеся на ПК или обратно на "Наземку" используют "Протокол телеметрии". На текущий момент, iNav гарантированно работает с двумя протоколами (MSP and LTM), которые поддерживаются ezgui, MP и mwp. В будущем, возможно адаптация для полного использования и протокола MAVLink (mwp already supports this MAVLink subset), this will allow other tools to be used, such as the cross-platform [QGroundControl](http://qgroundcontrol.org/). The MAVLink implementation currently proposed will only support push telemetry (i.e. mission monitoring, not mission planning).
-На данный момент опробованы модули 3DR 915mHz V2, с прошивкой MawLink, однако в конфигураторе iNAV (и с наземкой Ez-Gui) они нормально заработали только при активации протокола MSP [Сообщение на форуме](http://forum.rcdesign.ru/f123/thread443443-125.html#post7189475).
 
 ## MSP - MultiWii Serial Protocol
 
