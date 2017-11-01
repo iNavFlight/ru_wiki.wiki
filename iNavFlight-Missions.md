@@ -57,9 +57,9 @@ Mobile Flight: Configuration and ground control app for Cleanflight on iPhone ht
 
 WinGUI is a Windows program developed for Multiwii-nav. It is currently somewhat abandoned, but would be a viable basis for developing a Windows program for iNav navigation (or better, supporting both Multiwii and iNav, as do the other tools described here). Should anyone wish to rescue this fine application, the source code (GPL v3) may be found at https://code.google.com/archive/p/mw-wingui/.
 
-# Telemetry Hardware
+# Telemetry оборудование
 
-In order to transfer missions from the GCS to the flight controller, and to monitor / log flight data, it is necessary to   establish a data link between the GCS and the multirotor. Some popular technologies include:
+Для загрузки/выгрузки точек миссии в ПК, а так же для контроля их выполнения на вашем мониторе, необходимо иметь модули телеметрии. Примеры некоторых популярных вариантов:
 
 * Bluetooth
 * 3DR (433Mhz / 915Mhz)
@@ -94,6 +94,7 @@ Another, highly detailed how-to for ESP8266 and Cleanflight/Baseflight/INAV is a
 ## HR-12
 
 HR-12 is a comparable radio technology to 3DR with similar range and performance characteristics. Its configuration and usage with iNav is well documented https://quadmeup.com/diy-wireless-telemetry-link-for-uav/ and https://quadmeup.com/hc-12-433mhz-wireless-serial-communication-module-configuration/. The configuration documented would work equally well in ezgui and mwp.
+*небольшое уточнение: модули крайне капризные, особенно последнее время с Алиэкспресс. Связь не стабильная и не далёкая.
 
 ## Openlrsng
 
@@ -113,15 +114,16 @@ Other solutions include Dragonlink. Contributions to the wiki solicited!
 комбинацией стиков только потом отключать батарею. Перед полётом, после подключения батареи необходимо считать маршрут из памяти ПК, так же комбинацией стиков. Комбинации указаны ниже на изображении:
 ![комбинация стиков](http://s020.radikal.ru/i718/1702/4b/95f9a0fb85f2.png)
 
-# Telemetry Protocols
+# Протоколы телеметрии
 
-Data is transferred between the GCS and the FC using a "Telemetry Protocol". Currently, iNav offers two protocols (MSP and LTM), both of which are supported by ezgui and mwp. In the future, a minimal implementation of MAVLink will be offered (mwp already supports this MAVLink subset), this will allow other tools to be used, such as the cross-platform [QGroundControl](http://qgroundcontrol.org/). The MAVLink implementation currently proposed will only support push telemetry (i.e. mission monitoring, not mission planning).
+Данные, передающиеся на ПК или обратно на "Наземку" используют "Протокол телеметрии". На текущий момент, iNav гарантированно работает с двумя протоколами (MSP and LTM), которые поддерживаются ezgui, MP и mwp. В будущем, возможно адаптация для полного использования и протокола MAVLink (mwp already supports this MAVLink subset), this will allow other tools to be used, such as the cross-platform [QGroundControl](http://qgroundcontrol.org/). The MAVLink implementation currently proposed will only support push telemetry (i.e. mission monitoring, not mission planning).
+На данный момент опробованы модули 3DR 915mHz V2, с прошивкой MawLink, однако в конфигураторе iNAV (и с наземкой Ez-Gui) они нормально заработали только при активации протокола MSP [Сообщение на форуме](http://forum.rcdesign.ru/f123/thread443443-125.html#post7189475).
 
 ## MSP - MultiWii Serial Protocol
 
 MSP is the 'native' messaging protocol for iNav. It is well supported by the configurator, ezgui, mwp and many OSDs. It is all you need to upload missions and monitor flights. Its one disadvantage for mission monitoring is that it is a polled protocol, that is the GCS has to request data and the FC responds. This is not really an issue for some data links such as BT and WiFi, but the half-duplex nature of 3DR, where there is significant time cost in switching between receive and transmit modes, significantly limits the performance for mission monitoring.
 
-ezgui and mwp can mitigate this performance hit by using MSP for configuration, mission upload / verification and monitoring prior to arming, and when configured in the FC, switching to LTM for mission monitoring when armed. This switch-over is automatic and transparent to the user.
+ezgui, MP for iNAV and mwp can mitigate this performance hit by using MSP for configuration, mission upload / verification and monitoring prior to arming, and when configured in the FC, switching to LTM for mission monitoring when armed. This switch-over is automatic and transparent to the user.
 
 ## LTM - Light Telemetry
 
