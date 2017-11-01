@@ -2,18 +2,18 @@
 
 iNav поддерживает автономный полёт используя навигационные точки. In order to use this capability, it is also necessary to utilise and configure some supporting technologies, including:
 
-* A GCS (Ground Control Station). The GCS will typically provide functions to create waypoint (WP) missions, upload WP missions to the flight controller (FC), validate the mission, execute the mission and log the mission;
-* Telemetry Hardware. In order to transfer the mission to the FC and monitor the mission in real time during mission execution it is necessary to install and configure a telemetry system between the GCS and the multicopter.
+* GCS (Наземная контрольная станция). GCS (наземка) предназначена для создания точек полёта(WP), выгрузки их в полётный контроллер (ПК), проверку/сверку миссии/точек, выполнение миссии и запись/просмотр логов полёта (пишутся в устройство наземки);
+* Оборудование для телеметрии. Для выгрузки/загрузки точек или миссии в/из полётного контроллера и контроль за выполнением миссии в реальном времени на мониторе вашей наземки (планшет, телефон и т.п.) необходимо установить и настроить модули телеметрии как в настройках ПК, так и на стороне наземной станции.
 
 This wiki topic describes the software currently available and some of the telemetry options. Please also see the [wiki page on more general navigation mode options](https://github.com/iNavFlight/ru_wiki/wiki/8.-Navigation-modes#wp---autonomous-waypoint-mission).
 
-The MSP (MultiWii Serial Protocol) messages defining mission navigation are [documented](https://docs.google.com/document/d/16ZfS_qwc-rJeA7N5Tx0DA6wtgxl6HdGgaz-jE3lHBWs). This message set is supported by the **ezgui** and **mwp** ground stations.
+MSP (MultiWii протокол) messages defining mission navigation are [documented](https://docs.google.com/document/d/16ZfS_qwc-rJeA7N5Tx0DA6wtgxl6HdGgaz-jE3lHBWs). This message set is supported by the **ezgui** and **mwp** ground stations.
 
 # Станция наземного контроля (Ground Control Stations)
 
-Currently there are two GCS applications widely used for iNav mission management, [ezgui](http://ez-gui.com/) (Android) and [mwp](https://github.com/stronnag/mwptools) (Linux). In future, other options may become available, particularly as the MAVLink protocol becomes supported by iNav. However, MAVLink based tools will only provide monitoring.
+На данный момент известны уже три программы для Наземной станции под использование с прошивкой iNav, [ezgui](http://ez-gui.com/) (Android), [Mission Planner for INAV](https://play.google.com/store/apps/details?id=com.eziosoft.ezgui.inav&hl=en_GB), and [mwp](https://github.com/stronnag/mwptools) (Linux). In future, other options may become available, particularly as the MAVLink protocol becomes supported by iNav. However, MAVLink based tools will only provide monitoring.
 
-**ezgui** and **mwp** both support mission planning (they share a common mission definition file format, so missions can be used in either tool), mission upload / download, mission monitoring and mission logging. ezgui also provides a FC configuration capability. 
+**ezgui**, **Mission Planner for INAV** and **mwp** both support mission planning (they share a common mission definition file format, so missions can be used in either tool), mission upload / download, mission monitoring and mission logging. ezgui also provides a FC configuration capability. 
 
 ## EZGui (Android)
 
@@ -22,6 +22,12 @@ ezgui можно загрузить отсюда: [Google Play store](https://pl
 Базовые функции программы EZ-GUI и примеры установки миссий в iNav описаны [здесь](https://quadmeup.com/inav-cleanflight-learned-how-to-do-missions/).
 
 There is a [RC Groups support forum](http://www.rcgroups.com/forums/showthread.php?t=2511917)
+
+## Mission Planner for INAV (бета версия)
+
+MP for iNAV можно загрузить отсюда [Google Play store](https://play.google.com/store/apps/details?id=com.eziosoft.ezgui.inav&hl=en_GB).
+Программа пока не коммерческая (однако функционал пока не изучен), требования к Андроид не ниже 4,3
+Построена на базе вышеназванной программы, с упором на функционал айНАВ.
 
 ## Droid Planner 2 (Android)
 
