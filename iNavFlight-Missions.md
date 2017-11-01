@@ -87,9 +87,9 @@ Bluetooth is the easiest solution to get working with minimal effort. A cheap HC
 
 ## ESP8266
 
-ESP8266 is a small WiFi to serial bridge. It can be used to transport the serial data link over WiFi. It offers reasonable range (c. 300m) and convenience. The author has seen no evidence of interference between ESP8266 devices and 2.4GHz RC links.
+ESP8266 это WiFi to serial мост. Если желаете передавать/принимать данные по WiFi. Довольно ограниченное расстояние (максимум 300m) и надёжность. Автор предупреждает, что возможны интерференции ESP8266 модулей и 2.4GHz РУ.
 
-Расширенная настройка модуля ESP8266 здесь [детальная информация по настрокам](https://github.com/iNavFlight/ru_wiki/wiki/iNavFlight-Missions#esp8266-1), некоторые данные можете найти здесь [ RC Groups post](http://www.rcgroups.com/forums/showpost.php?p=35007195&postcount=6645). That post demonstrates excellent coverage out to 150m using mwp, ESP07 and ESP01 modules and the standard vendor firmware. The ESP07 module works well with an external antenna.
+Расширенная настройка модуля ESP8266 здесь [детальная информация по настройкам](https://github.com/iNavFlight/ru_wiki/wiki/iNavFlight-Missions#esp8266-1), некоторые данные можете найти здесь [ RC Groups post](http://www.rcgroups.com/forums/showpost.php?p=35007195&postcount=6645). That post demonstrates excellent coverage out to 150m using mwp, ESP07 and ESP01 modules and the standard vendor firmware. The ESP07 module works well with an external antenna.
 
 There is an ezgui [howto](http://ez-gui.com/manual/multiwii-clearflight-wifi-to-ezi-gui-how-to/) on ESP8266 devices.
 
