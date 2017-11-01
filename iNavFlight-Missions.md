@@ -81,7 +81,9 @@ Bluetooth is the easiest solution to get working with minimal effort. A cheap HC
 
 3DR технология средней дистанции, возможна связь до 1км. Расстояние зависит от настроек модулей, подробнее: [здесь](http://ardupilot.org/copter/docs/common-3dr-radio-advanced-configuration-and-technical-information.html)
 
-Расширенные настройки для 3DR [is detailed at the end of this wiki page](https://github.com/iNavFlight/ru_wiki/wiki/iNavFlight-Missions#3dr-1).
+Расширенные настройки для 3DR [is detailed at the end of this wiki page](https://github.com/iNavFlight/ru_wiki/wiki/iNavFlight-Missions#3dr-1)
+
+Так же, можно воспользоваться фирменной утилитой для настройки [скачать](http://apmcopter.ru/go2/http://www.rctimer.com/download/RCTIMER_Radio.rar).
 
 ## ESP8266
 
