@@ -172,23 +172,34 @@ From this, some configuration examples; both these examples assume a PPM RX:
 
 Using a serial RX is more difficult, particularly for F1 devices. For F3, in the final example, putting the serial RX (Sbus, SpekSat) on UART3 and using soft serial for for MSP+LTM would be an acceptable solution.
 
-# Mission Planning
+# Планирование маршрута
+## В данном разделе опишем коротко функционал.
+
+
+***
+
+Для этого нам потребуется наземная станция (телефон/планшет с программой телеметрии, упоминавшихся [здесь](https://github.com/iNavFlight/ru_wiki/wiki/iNav-%D0%9F%D0%BE%D0%BB%D1%91%D1%82%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B8%D1%81%D1%81%D0%B8%D0%B8) ) и заданные в конфигураторе полётные режимы NAV WP и  GCS NAV.
+Первый активирует загруженный маршрут, второй позволяет использовать режим "следуй за мной". (Можно включать одновременно на одном тумблере.)
+
+Расставили на карте необходимые точки маршрута, выгрузили маршрут в ПК (всё на включенном коптере/самолёте и после выгрузки можно произвести загрузки из ПК, для проверки правильности переданной информации), взлетели и, активировав режим тумблером, наблюдаем за выполнением задания визуально и/или на экране телефона/планшета
+
+***
 
 iNav currently supports a subset of the WP / Mission MSP
 ["specification"](https://docs.google.com/document/d/16ZfS_qwc-rJeA7N5Tx0DA6wtgxl6HdGgaz-jE3lHBWs). The
 following waypoint types are available (iNav 1.1).
 
-* Waypoint (leg speed addition)
-* Infinite position hold
-* RTH (auto land available from 1.2 RC1)
+* Точка маршрута (leg speed addition)
+* Бесконечное удерживание позиции
+* RTH (автовозврат домой доступен с прошивки 1.2 RC1)
 
-The following MW-NAV / MSP functions are **not** yet implemented:
+Некоторые виды точек MW-NAV / MSP **НЕ** функционируют:
 
-* Timed Position Hold
-* Set POI
+* Удержание позиции по времени
+* Установка точки интереса
 * Jump
-* Set Heading
-* Land
+* Установка направления
+* Посадка
 
 ezgui and mwp support iNav WP navigation; they both use the mission definition originally implemented in WinGui, thus mission definitions are interchangeable between these application (and mw-nav if you limit the mission features to the common subset).
 
